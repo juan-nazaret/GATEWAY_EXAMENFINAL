@@ -1,5 +1,6 @@
 package com.mx.Gateway.security;
 
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.cloud.gateway.filter.GlobalFilter;
 import org.springframework.cloud.gateway.filter.GatewayFilterChain;
@@ -54,3 +55,6 @@ public class JwtGatewayFilter implements GlobalFilter{
 	
 	
 }
+
+
+
